@@ -4,7 +4,7 @@ Here you'll find all of the necessary information to help you use Slate!
 
 ## Relevant Pages:
 
-- [Getting Started]()
+- [Getting Started](getting-started)
 - [Templates]()
   - [Main Menu]()
   - [Song Select]()
