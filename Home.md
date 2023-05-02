@@ -13,7 +13,7 @@ The idea behind using this type of templates is that you can design the entire U
 
 Before we get started, we might need to do some setup in Photoshop to ensure that Slate will work properly, otherwise your skin will not export correctly.
 
-If you're using Photoshop CC 2020 or above, you will need to enable an option called `Enable Legacy "Export As"` from the Preferenes > Export menu.
+If you're using Photoshop CC 2020 or above, you will need to enable an option called `Enable Legacy "Export As"` from the Preferences > Export menu.
 
 If you're on Photoshop CC 2020 and don't see this option, no further setup is required.
 
