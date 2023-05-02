@@ -32,6 +32,7 @@ Slate can be downloaded from the [Releases](https://github.com/XetThe/osu-slate/
   - [osu!mania]()
   - [Pause - Fail Menu]()
   - [Ranking Panel]()
+  - [Mods]()
 
 - Template skin.ini
 
