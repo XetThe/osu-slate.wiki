@@ -36,6 +36,6 @@ Slate can be downloaded from the [Releases](https://github.com/XetThe/osu-slate/
 
 - Template skin.ini
 
-- Blank PNG files (Hide 300s, Sliderends, and whatnot)
+- Blank PNG files (Hide 300s, Slider ends, and whatnot)
 
 To learn how to use these files, go to their respective wiki page.
