@@ -6,20 +6,20 @@ These documents explain in depth how every part of the template works.
 
 # About Slate
 
-Slate is a highly accurate osu! skin template, designed to make osu! skinning easy. Its use consists mainly on the use of the [Master Templates](/masterTemplate) built-in to most of the important interface files, such as the [Song Select](/songSelect).
+Slate is a highly accurate osu! skin template, designed to make osu! skinning easy. Its use consists mainly on the use of the [Master Templates](Master-Template) built-in to most of the important interface files, such as the [Song Select](Song-Select).
 The idea behind using this type of templates is that you can design the entire UI in a single file, and once saved, it will update every other layer in the file so it can be exported **as fast as possible**.
 
 # Setting up Photoshop (CC 2020 and above)
 
 Before we get started, we might need to do some setup in Photoshop to ensure that Slate will work properly, otherwise your skin will not export correctly.
 
-If you're using Photoshop CC 2020 or above, you will need to enable an option called `Enable Legacy "Export As"` from the Preferences > Export menu.
+If you're using Photoshop CC 2020 or above, you may need to enable an option called `Enable Legacy "Export As"` from the Preferences > Export menu.
 
 If you're on Photoshop CC 2020 and don't see this option, no further setup is required.
 
 # Download Slate
 
-Slate can be downloaded from the [Releases](https://github.com/XetThe/osu-slate/releases) tab as a .osk file, which contains:
+Slate can be downloaded from [Code](https://github.com/XetThe/osu-slate) > Download ZIP, or using `git clone`, the download contains:
 
 
 - Source Files
