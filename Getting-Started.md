@@ -21,7 +21,6 @@ If you're on Photoshop CC 2020 and don't see this option, no further setup is re
 
 Slate can be downloaded from [Code](https://github.com/XetThe/osu-slate) > Download ZIP, or using `git clone`, the download contains:
 
-
 - Source Files
   - [Menu Background]()
   - [Song Select]()
