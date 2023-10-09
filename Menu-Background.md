@@ -50,7 +50,3 @@ From lightest to darkest, they represent:
 - osu! cookie size at the end of a beat measure while being hovered
 
 This feature makes it easy to see what parts of the background will be covered by the osu! cookie, similar to the art contest templates with a dotted osu! cookie.
-
-# Master Templates
-
-This file doesn't have any Master Templates
