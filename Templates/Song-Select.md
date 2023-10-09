@@ -28,7 +28,7 @@ Once you finish working, you can save the template like any normal file and wait
 
 The Quick Sort and Group / Sort dropdown menus are located under Main > selection-mode > Main > GS & QS
 
-![Group / Sort and Quick Sorts](gs_qs.png)
+![Group / Sort and Quick Sorts](img/gs_qs.png)
 
 _Group / Sort and Quick Sorts_
 
