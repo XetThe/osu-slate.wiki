@@ -27,8 +27,8 @@ Supported aspect ratios can be seen in the top right corner, and are the followi
 - 16:10
 - 16:9
 - 21:9
-  - 2560x1080
-  - 3440x1440
+  - 2560x1080 (64:27)
+  - 3440x1440 (43:18)
 - 32:9
 
 A letterbox is located at the top and bottom, and serves as a margin for the same letterbox in-game, which contains:
