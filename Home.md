@@ -6,8 +6,8 @@ Here you'll find all of the necessary information to help you use Slate!
 
 - [Getting Started](getting-started)
 - [Templates]()
-  - [Main Menu]()
-  - [Song Select](song-select)
+  - [Main Menu](templates/menu-background)
+  - [Song Select](templates/song-select)
   - [Mod Selection]()
   - [Gameplay]()
     - [Global Gameplay]()
