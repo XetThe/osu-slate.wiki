@@ -2,7 +2,7 @@
 
 Here you'll find all of the necessary information to help you use Slate!
 
-## Relevant Pages:
+## Index
 
 - [Getting Started](getting-started)
 - [Templates]()
