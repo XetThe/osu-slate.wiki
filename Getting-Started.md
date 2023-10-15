@@ -19,7 +19,7 @@ Once it's enabled, you also want to make sure it's enabled in the template you'r
 
 ## Note for CC 2020 and above
 
-If you're using Photoshop CC 2020 or above, you may need to enable an option called **Enable Legacy "Export As"** from the Preferences > Export menu.
+If you're using Photoshop CC 2020 or above, you may need to enable an option called **Enable Legacy "Export As"** from Edit > Preferences > Export.
 
 If you're on Photoshop CC 2020 and don't see this option, no further setup is required.
 
